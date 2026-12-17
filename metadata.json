@@ -1,0 +1,6 @@
+{
+  "name": "BIS Trading Desk — AI Market Analysis & Decision System",
+  "description": "Meja trading berbasis AI dengan 12 pilar analisis pasar, BIS Decision Engine, database spreadsheet, dan integrasi Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
